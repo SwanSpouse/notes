@@ -3,15 +3,9 @@ site:
   title: notes
   structure:
     - type: space
-      key: space-1
-      title: changes/2
-      path: changes-2
-      content:
-        directory: ./changes-2
-    - type: space
       key: space-2
       title: 1.0.0
       path: master
       default: true
       content:
-        directory: ./master
+        directory: ./
